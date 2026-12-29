@@ -1,7 +1,7 @@
 {
- "codigo": 17,
- "version": "0.9.8",
- "notas": "El espectrograma queda limpio: SEF95 y SEF50 salen solo en su gráfica de abajo.",
- "apk": "LectorEEG-0.9.8.apk",
- "sha256": "c11be58338bc0a8db9e1a6e3125b55d0c2f917a64e2a9ffb01b2d4ffa8e3697f"
+ "codigo": 18,
+ "version": "0.9.9",
+ "notas": "La curva de supresiones de alfa usa un filtro más fino: la onda lenta grande ya no tapa los cortes.",
+ "apk": "LectorEEG-0.9.9.apk",
+ "sha256": "fd8e118717815943d4cffd49f4d84e7f2a32255bd057c35ad05902ff164a93c8"
 }
