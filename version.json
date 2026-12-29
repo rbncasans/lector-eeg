@@ -1,7 +1,7 @@
 {
- "codigo": 16,
- "version": "0.9.7",
- "notas": "Botón «Gráficas» para encender o apagar gráficas enteras; las demás se agrandan. Al abrir un archivo ofrece guardarlo en la biblioteca.",
- "apk": "LectorEEG-0.9.7.apk",
- "sha256": "dca0f2bec4c390423c200de1398831932addc6df02c1b8394ea4d30a552ed629"
+ "codigo": 17,
+ "version": "0.9.8",
+ "notas": "El espectrograma queda limpio: SEF95 y SEF50 salen solo en su gráfica de abajo.",
+ "apk": "LectorEEG-0.9.8.apk",
+ "sha256": "c11be58338bc0a8db9e1a6e3125b55d0c2f917a64e2a9ffb01b2d4ffa8e3697f"
 }
