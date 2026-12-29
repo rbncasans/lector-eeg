@@ -1,7 +1,7 @@
 {
- "codigo": 18,
- "version": "0.9.9",
- "notas": "La curva de supresiones de alfa usa un filtro más fino: la onda lenta grande ya no tapa los cortes.",
- "apk": "LectorEEG-0.9.9.apk",
- "sha256": "fd8e118717815943d4cffd49f4d84e7f2a32255bd057c35ad05902ff164a93c8"
+ "codigo": 19,
+ "version": "0.9.10",
+ "notas": "Ayuda dentro de la app: qué es cada cosa, con dibujos, implicaciones clínicas y fuentes. Toca el «?» o cualquier número. El acoplamiento delta-alfa sale ahora en % explicado (R²).",
+ "apk": "LectorEEG-0.9.10.apk",
+ "sha256": "3ec2cf929edae5594e5a23e978ae26ffcdc162eab85f78414b39f696a4f29a44"
 }
