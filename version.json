@@ -1,7 +1,7 @@
 {
- "codigo": 8,
- "version": "0.8",
- "notas": "Avisa cuando hay una versión nueva y la instala desde la propia app.",
- "apk": "LectorEEG-0.8.apk",
- "sha256": "9d83bfb60bdd4519974dcc01dccea362685d123831ce70eca3ce261af1b7d452"
+ "codigo": 9,
+ "version": "0.9",
+ "notas": "Abre los casos descargados de la memoria del Conox y enseña el avance de la descarga.",
+ "apk": "LectorEEG-0.9.apk",
+ "sha256": "5c71cfaffc0abb1db01f8036651743c1dca46fa382cc283e8da1876d3416ea84"
 }
