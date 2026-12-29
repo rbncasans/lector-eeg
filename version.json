@@ -1,7 +1,7 @@
 {
- "codigo": 9,
- "version": "0.9",
+ "codigo": 10,
+ "version": "0.9.1",
  "notas": "Abre los casos descargados de la memoria del Conox y enseña el avance de la descarga.",
- "apk": "LectorEEG-0.9.apk",
- "sha256": "5c71cfaffc0abb1db01f8036651743c1dca46fa382cc283e8da1876d3416ea84"
+ "apk": "LectorEEG-0.9.1.apk",
+ "sha256": "7225d6d0bbce4a74df431d206e6675c294cb13d7553e2db4179dc13623bbd5a5"
 }
