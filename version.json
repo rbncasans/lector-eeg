@@ -1,7 +1,7 @@
 {
- "codigo": 12,
- "version": "0.9.3",
- "notas": "Toca el nombre de una curva para apagarla o encenderla.",
- "apk": "LectorEEG-0.9.3.apk",
- "sha256": "1dccf6bc08718b3a1bebaf2f0303df055e5c4a89885b9db45cc04c3892449997"
+ "codigo": 13,
+ "version": "0.9.4",
+ "notas": "Gráficas graduadas (20, 40, 60, 80; dB de 10 en 10) y alfa en valor absoluto con el relativo entre paréntesis.",
+ "apk": "LectorEEG-0.9.4.apk",
+ "sha256": "1b342f413a6e206142533998bc17d7aa0f601c02fb0fd0a458a09071481a6ba2"
 }
