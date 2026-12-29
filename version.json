@@ -1,7 +1,7 @@
 {
- "codigo": 15,
- "version": "0.9.6",
- "notas": "Tres curvas nuevas de alfa: supresiones (%), frecuencia pico (Hz) y acoplamiento delta-alfa (experimental, apagado de inicio).",
- "apk": "LectorEEG-0.9.6.apk",
- "sha256": "6656bbe3a75a8b3ac5c854c5c61041d4941806fe7d835b3401bfdc1681a786e3"
+ "codigo": 16,
+ "version": "0.9.7",
+ "notas": "Botón «Gráficas» para encender o apagar gráficas enteras; las demás se agrandan. Al abrir un archivo ofrece guardarlo en la biblioteca.",
+ "apk": "LectorEEG-0.9.7.apk",
+ "sha256": "dca0f2bec4c390423c200de1398831932addc6df02c1b8394ea4d30a552ed629"
 }
