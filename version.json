@@ -1,0 +1,7 @@
+{
+ "codigo": 8,
+ "version": "0.8",
+ "notas": "Avisa cuando hay una versión nueva y la instala desde la propia app.",
+ "apk": "LectorEEG-0.8.apk",
+ "sha256": "9d83bfb60bdd4519974dcc01dccea362685d123831ce70eca3ce261af1b7d452"
+}
