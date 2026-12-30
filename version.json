@@ -1,7 +1,7 @@
 {
- "codigo": 20,
- "version": "0.9.11",
- "notas": "En «Fijar referencia» puedes volver a la automática (primeros 5 minutos estables). La ayuda explica cómo se elige y trae las ecuaciones.",
- "apk": "LectorEEG-0.9.11.apk",
- "sha256": "b4656db761da4ceeb1f361c55848e63e12b8cb83da5d10fb271dcf775cd36fd5"
+ "codigo": 21,
+ "version": "0.9.12",
+ "notas": "Pico del huso 6-18 Hz con su banda; acoplamiento por indice de Tort; supresion propia sobre el EEG crudo; variabilidad (DE) de qCON y qNOX; gamma apagada de inicio; edad y descarte por SQI<50 opcionales; ayuda ampliada.",
+ "apk": "LectorEEG-0.9.12.apk",
+ "sha256": "73d9c840824326ee27cc974f4fe20a1369bfeb529143834bc6e45e9e94dd2f60"
 }
