@@ -1,7 +1,7 @@
 {
- "codigo": 22,
- "version": "0.9.13",
- "notas": "Corregido el calculo del acoplamiento (los valores de la 0.9.12 no sirven). DE junto a qCON y qNOX, valor del cursor junto a cada curva y leyendas siempre legibles.",
- "apk": "LectorEEG-0.9.13.apk",
- "sha256": "d5b7dbe64a7db8daf6a32210eb5505172909763595bf1fbaf652e5ef4ed2e684"
+ "codigo": 23,
+ "version": "0.9.14",
+ "notas": "Ayuda con imagenes en todos los apartados: 26 dibujos nuevos, dentro del texto y junto a lo que explican.",
+ "apk": "LectorEEG-0.9.14.apk",
+ "sha256": "1111e68dfb30857175b5a55340a2fff445b1564c669a9d8fc827891a8710ecde"
 }
